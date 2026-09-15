@@ -2,36 +2,32 @@
 
 Fill this in during Recitation 0. Everything in angle brackets is yours to replace.
 
-## The object
+## My Bed
 
-<Which object? Pick a real thing from your own life — the one from Tuesday's exit
-ticket is perfect. Not a thing from a program.>
+My object is my bed back home not here on campus. I dream of it while being here.
 
-## Its identity
+## Its in my own space 
 
-<What makes this one different from every other one like it? A serial number, a name,
-a seat number — whatever makes it *this* one and not a copy.>
+My bed is unlike any other because my entire family sleeps in it even though they have beds of their own.
 
-## Its one responsibility
+## For rest and recovery 
 
-<One sentence, starting with a verb. If you need the word "and", you are probably
-looking at two objects.>
+the bed is for my rest and recovery. I get the best sleep when I'm home.
 
 ## Class diagram
 
 Replace `Example` below with your object. **State on top, behavior underneath.**
 
-```mermaid
+```My bed diagram 
 classDiagram
-    class Example {
-        String owner
-        int count
-        doThing() void
-        isReady() boolean
+    Bed {
+        String: World's Most Comfortable Bed!
+        int: covers 
+        sleep() boolean 
+        playingGames() boolean
     }
 ```
 
 ## What I am unsure about
 
-<Anything you could not decide. Say so plainly — this is graded as honesty, not as
-weakness.>
+Being able to articulate my thought process while having a difficult time understanding problems.
